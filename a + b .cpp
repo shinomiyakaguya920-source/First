@@ -18,6 +18,7 @@ int main() {
     } else {
         std::cout << "输入错误，请输入有效的整数。" << std::endl;
     }
+    //114514
 
     return 0; // 程序正常结束
 }
